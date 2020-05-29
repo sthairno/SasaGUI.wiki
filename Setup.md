@@ -12,7 +12,7 @@
    
    void Main()
    {
-   +   SasaGUI::SasaGUIManager gui;
+   +   SasaGUI::GUIManager gui;
        
        while(System::Update())
        {
