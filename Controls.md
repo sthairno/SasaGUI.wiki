@@ -2,7 +2,7 @@
 
 ## タブ
 
-![tab](wiki/images/tab.png)
+![tab](images/tab.png)
 
 ## チェックボックス
 
