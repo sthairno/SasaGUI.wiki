@@ -31,7 +31,7 @@ void Main()
         //"window"というタイトルのウィンドウを作成
         gui.windowBegin(U"window");
         //ウィンドウ内に配置
-        gui.label(U"Hoge");
+        gui.label(U"Fuga");
         gui.windowEnd();
         
         gui.frameEnd();
